@@ -36,7 +36,5 @@ while True:
         print("Programa Encerrado!")
         break
     else:
-        print("Opção inválid. Tente novamente")
-
-    
+        print("Opção inválid. Tente novamente") 
         
